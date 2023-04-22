@@ -25,8 +25,3 @@ Add this to your `tsconfig.json`:
     }
 }
 ```
-Type definitions are available for Factorio Test for IDE support:
-
-If using `lua` and type documentation comments (e.g. sumenko lua, emmyLua, luanalysis):
-
-- Copy the `Factorio Test.def.lua` at the root of this repository somewhere, and include it in your project.
