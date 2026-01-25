@@ -27,6 +27,7 @@ npx factorio-test run -p ./my-mod
 The CLI will try to auto-detect your factorio installation, setup a isolated data directory for mods, saves, and config; download mods if needed; then run tests in headless mode.
 By default it use a bundled save file, that has an empty world, is filled with lab tiles, and has one player with the name "" (empty string).
 Exits with code 0 only if all tests pass.
+Messages logged via `print` or `localised_print` are captured and shown with failing tests.
 
 You can also run with [--graphics], which instead launches the game in graphical mode with the same settings and setup.
 
