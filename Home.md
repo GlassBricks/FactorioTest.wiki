@@ -1,5 +1,9 @@
 Welcome to the Factorio Test wiki!
 
-See [[Getting started]] for a quickstart.
+See [[Getting Started]] for a quickstart guide.
 
-More pages can be found in the sidebar ->
+## What's New in v3.0 highlights
+
+- **Watch Mode**: Auto-reload and rerun tests on file changes with `-w/--watch`
+- **CLI Improvements**: Progress bar, quiet mode, and test results file output
+- **Bail on Failure**: Stop test runs early with `--bail`

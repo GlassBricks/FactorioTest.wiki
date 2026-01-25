@@ -1,6 +1,10 @@
+[Home](./Home)
+
 [Getting Started](./Getting-Started)
 
-* [Defining tests](./Defining-tests)
-* [Running tests](./Running-tests)
-* [Development tools](./Development-tools)
-* [Remote interface](./Remote-interface)
+* [Configuration](./Configuration)
+* [Writing Tests](./Writing-Tests)
+* [Running Tests](./Running-Tests)
+* [CLI Reference](./CLI-Reference)
+* [Development Tools](./Development-Tools)
+* [Remote Interface](./Remote-Interface)

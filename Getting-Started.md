@@ -1,12 +1,11 @@
-## Quickstart
+## Setup
 
-1. Add one or more test files to your mod, such as:
+1. Add one or more test files to your mod:
 
 ```lua
 -- my-first-test.lua
 test("Hello, World!", function()
-    assert.not_equal("Hello", "World")
-    assert.are_equal(game.surfaces[1].name, "nauvis")
+    assert(game.surfaces[1].name == "nauvis")
 end)
 ```
 
@@ -14,16 +13,36 @@ end)
 
 ```lua
 if script.active_mods["factorio-test"] then
-    require("__factorio-test__/init")({ "my-first-test" })
-    -- the first argument is a list of test files (require paths) to run
+    require("__factorio-test__/init")({ "my-first-test" }, { --[[ optional config ]] })
 end
 ```
 
-3. Open factorio and install the mod `factorio-test` from the mod portal.
-4. Open/create a save.
-5. Click the "Tests" button in the top left corner, and select your mod
-6. Click "Reload mods and run tests"
+See [[Configuration]] for config options.
 
-## Next steps
+## Running Tests with CLI (Recommended)
+
+Install the CLI with npm:
+
+```bash
+npm install -g factorio-test-cli
+# or, as a dev dependency
+npm install -D factorio-test-cli
+```
+
+Run tests:
+
+```bash
+npx factorio-test run -p ./path/to/your/mod
+```
+
+For more details, see `factorio-test run --help` or [[CLI Reference]].
+
+## Running Tests in-game
+
+This will require some manual setup.
+
+See [[Running-Tests#running-in-game]].
+
+## Next Steps
 
 See the sidebar for more information on particular topics.
